@@ -19,14 +19,22 @@
     }
     main {
       width: min(100%, 620px);
-      padding: 64px 28px;
+      padding: 52px 28px;
       text-align: center;
       background: #fffdf9;
       border: 1px solid #eee3d7;
       border-radius: 24px;
       box-shadow: 0 16px 48px rgba(90, 65, 43, .08);
     }
-    .icon { font-size: 48px; }
+    .avatar {
+      display: block;
+      width: 152px;
+      height: 152px;
+      margin: 0 auto 22px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid #f1e4d6;
+    }
     h1 { margin: 18px 0 12px; font-size: clamp(2rem, 7vw, 3rem); }
     p { margin: 0; color: #806b5b; font-size: 1.15rem; }
     .line { width: 48px; height: 3px; margin: 28px auto 0; background: #d9b995; border-radius: 9px; }
@@ -34,7 +42,7 @@
 </head>
 <body>
   <main>
-    <div class="icon" aria-hidden="true">🥐</div>
+    <img class="avatar" src="./profile.jpg.jpg" alt="周芮安的個人頭像">
     <h1>周芮安</h1>
     <p>喜歡做麵包</p>
     <div class="line" aria-hidden="true"></div>
